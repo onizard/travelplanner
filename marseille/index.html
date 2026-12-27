@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marseille en famille — planning mardi à vendredi</title>
+<style>
+:root{--bg:#f6f1e7;--card:#fffdf8;--ink:#1d2b3a;--mut:#5d6b78;--sea:#0f5c8a;--sea2:#dcecf5;--sun:#e8a21c;--sun2:#fdf0cf;--line:#e4dccb;--ok:#2f8f5b;--warn:#b4472b;--warn2:#fbe6df}
+@media (prefers-color-scheme:dark){:root{--bg:#10202c;--card:#182c3a;--ink:#eef3f6;--mut:#a5b5c1;--sea:#7cc4ea;--sea2:#1f3d50;--sun:#f1bc4f;--sun2:#3d3419;--line:#2b4252;--ok:#6fcf97;--warn:#f0957c;--warn2:#43261f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:0 16px 48px}
+h1,h2,h3,p{margin:0}
+a{color:var(--sea)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+header{padding:28px 0 14px}
+.kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--sea);font-weight:700}
+h1{font-size:30px;line-height:1.15;margin:6px 0 8px;font-weight:800}
+.lead{color:var(--mut)}
+.base{margin-top:14px;background:var(--sea2);border-radius:14px;padding:12px 14px;font-size:14.5px}
+.base b{color:var(--sea)}
+</style>
+<header>
+  <div class="kicker">29 décembre → 1er janvier</div>
+  <h1>Marseille en famille, de 2 ans ½ à 11 ans</h1>
+  <p class="lead">Quatre journées au départ de Saint-Barnabé, une grosse sortie par jour, sieste possible en poussette ou en voiture, et un vendredi court pour être rentrés avant shabbat.</p>
+  <div class="base"><b>Métro M1 depuis Saint-Barnabé :</b> direct jusqu'à Cinq-Avenues–Longchamp et Vieux-Port (environ 10 à 15 min). La voiture ne sert que mercredi et vendredi.</div>
+</header>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+nav a{display:block;text-align:center;text-decoration:none;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:8px 2px;font-weight:700;font-size:14px;line-height:1.2}
+nav a small{display:block;font-weight:500;color:var(--mut);font-size:11.5px}
+nav a.on{background:var(--sea);border-color:var(--sea);color:var(--bg)}
+nav a.on small{color:var(--bg);opacity:.85}
+.prog{height:4px;border-radius:4px;background:var(--line);margin-top:6px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--sun);transition:width .3s}
+</style>
+<nav id="tabs">
+  <a href="#mardi" data-d="mardi">Mardi<small>29 déc.</small><span class="prog"><i></i></span></a>
+  <a href="#mercredi" data-d="mercredi">Mercredi<small>30 déc.</small><span class="prog"><i></i></span></a>
+  <a href="#jeudi" data-d="jeudi">Jeudi<small>31 déc.</small><span class="prog"><i></i></span></a>
+  <a href="#vendredi" data-d="vendredi">Vendredi<small>1er janv.</small><span class="prog"><i></i></span></a>
+</nav>
+
+<style>
+section.day{padding-top:18px}
+.js section.day{display:none}.js section.day.on{display:block}
+.day h2{font-size:23px;font-weight:800;line-height:1.2}
+.day .sub{color:var(--mut);margin:4px 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.chip{font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:99px;background:var(--sun2);color:var(--ink)}
+.chip.sea{background:var(--sea2)}
+.step{display:grid;grid-template-columns:58px 1fr;gap:10px;position:relative;padding-bottom:12px}
+.step .t{font-weight:800;color:var(--sea);font-size:14.5px;padding-top:14px;text-align:right}
+.step .c{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:12px 14px}
+.step label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.step input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--ok);flex:none}
+.step h3{font-size:16.5px;line-height:1.3}
+.step p{font-size:14.5px;color:var(--mut);margin-top:6px}
+.step p b{color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.tag{font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:6px;background:var(--sea2);color:var(--sea)}
+.tag.w{background:var(--warn2);color:var(--warn)}
+.step.done .c{opacity:.55}.step.done h3{text-decoration:line-through}
+.meteo{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:center;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:14px}
+.meteo .ico{font-size:34px;line-height:1;grid-row:span 2}
+.meteo .big{font-weight:800;font-size:16.5px}
+.meteo .big span{font-weight:600;color:var(--mut);font-size:14px}
+.meteo .verdict{font-size:14.5px;color:var(--mut)}
+.meteo .verdict b{color:var(--ok)}.meteo .verdict b.no{color:var(--warn)}
+.meteo .maj{grid-column:1/-1;font-size:12px;color:var(--mut);margin-top:4px}
+details{background:var(--card);border:1.5px dashed var(--line);border-radius:14px;padding:10px 14px;margin:6px 0 0;font-size:14.5px}
+summary{font-weight:700;cursor:pointer}
+details ul{margin:8px 0 2px;padding-left:18px;color:var(--mut)}
+details li{margin:4px 0}
+.note{background:var(--warn2);color:var(--ink);border-radius:14px;padding:10px 14px;font-size:14.5px;margin-bottom:14px}
+.note b{color:var(--warn)}
+</style>
+
+<section class="day" id="mardi">
+  <h2>Vieux-Port, petit train et santons</h2>
+  <p class="sub">La journée « carte postale ». Le Mucem est fermé le mardi, donc on reste côté port.</p>
+  <div class="meteo"><div class="ico">☀️</div><div class="big">Grand soleil · 7° / 15° <span>· pluie 0 % · rafales 29 km/h</span></div><div class="verdict"><b>Pique-nique : oui.</b> La plus belle journée de la semaine, vent faible.</div><div class="maj">Prévision Marseille relevée dimanche 27 déc. à midi</div></div>
+  <div class="chips"><span class="chip sea">Métro M1 → Vieux-Port</span><span class="chip">Poussette OK</span><span class="chip">Budget léger</span></div>
+
+  <div class="step"><div class="t">9h45</div><div class="c"><label><input type="checkbox" id="ma1"><h3>Métro jusqu'au Vieux-Port, marché aux poissons</h3></label>
+    <p>Arrivée sous l'ombrière-miroir : les petits adorent se voir à l'envers au plafond. Les pêcheurs vendent sur le quai le matin.</p>
+    <div class="tags"><span class="tag">Tous âges</span><span class="tag">Gratuit</span></div></div></div>
+
+  <div class="step"><div class="t">10h30</div><div class="c"><label><input type="checkbox" id="ma2"><h3>Petit train jusqu'à Notre-Dame de la Garde</h3></label>
+    <p>Départ quai du Port. Le circuit passe par les forts, le vallon des Auffes et la Corniche, puis monte au plus beau panorama de la ville (arrêt de 20 min minimum en haut, retour par un train suivant). Comptez 1h15 à 1h30. <b>11 € adulte, 6 € enfant.</b> En hiver, un départ environ toutes les 40 min.</p>
+    <div class="tags"><span class="tag">Tous âges</span><span class="tag">Évite la montée à pied</span><span class="tag w">Couvrir les enfants : mistral en haut</span></div></div></div>
+
+  <div class="step"><div class="t">12h30</div><div class="c"><label><input type="checkbox" id="ma3"><h3>Déjeuner autour du port</h3></label>
+    <p>Pique-nique sur les bancs du quai s'il fait beau, ou à l'abri côté cours Estienne-d'Orves (piéton, les enfants peuvent courir).</p></div></div>
+
+  <div class="step"><div class="t">14h00</div><div class="c"><label><input type="checkbox" id="ma4"><h3>Foire aux santons et marché de Noël</h3></label>
+    <p>Sur le quai du Port, ouverts de 10h à 19h jusqu'au 3 janvier. Défi pour les grands : retrouver le pêcheur, le boulanger, le ravi… et choisir un santon souvenir chacun.</p>
+    <div class="tags"><span class="tag">Tous âges</span><span class="tag">Entrée gratuite</span></div></div></div>
+
+  <div class="step"><div class="t">15h00</div><div class="c"><label><input type="checkbox" id="ma5"><h3>Le Panier et la Vieille Charité</h3></label>
+    <p>Ruelles colorées, street art à chercher, glace ou navette en route. Ça monte : porte-bébé plus pratique que la poussette pour le petit, ou sieste en poussette en restant sur le quai. Retour métro vers 16h30.</p>
+    <div class="tags"><span class="tag">Dès 4-5 ans à pied</span><span class="tag w">Escaliers</span></div></div></div>
+
+  <details><summary>Plan B pluie ou mistral</summary><ul>
+    <li>Inverser avec jeudi matin : Muséum d'histoire naturelle au Palais Longchamp (ouvert le mardi, 9h–18h).</li>
+    <li>Cosquer Méditerranée est ouvert tous les jours, mais la grotte est interdite aux moins de 3 ans.</li>
+  </ul></details>
+</section>
+
+<section class="day" id="mercredi">
+  <h2>Zoo de La Barben</h2>
+  <p class="sub">La grande sortie en voiture, celle qui met tous les âges d'accord.</p>
+  <div class="meteo"><div class="ico">☁️</div><div class="big">Couvert · 7° / 13° <span>· pluie 15 % · rafales 23 km/h</span></div><div class="verdict"><b>Pique-nique : oui, bien couverts.</b> Calme et presque sec ; un peu plus frais au zoo, dans les terres.</div><div class="maj">Prévision Marseille relevée dimanche 27 déc. à midi</div></div>
+  <div class="chips"><span class="chip sea">Voiture · environ 50 min à 1 h</span><span class="chip">Poussette conseillée</span><span class="chip">Réserver en ligne</span></div>
+
+  <div class="step"><div class="t">9h30</div><div class="c"><label><input type="checkbox" id="me1"><h3>Départ de Saint-Barnabé</h3></label>
+    <p>Direction Salon-de-Provence / Pélissanne. Emporter bonnets, goûter et de quoi pique-niquer.</p></div></div>
+
+  <div class="step"><div class="t">10h30</div><div class="c"><label><input type="checkbox" id="me2"><h3>Matinée au zoo</h3></label>
+    <p>Ouvert tous les jours de l'année. Commencer par les grands animaux (girafes, éléphants, fauves) tant que tout le monde a des jambes. Par temps froid, certains animaux restent à l'intérieur.</p>
+    <div class="tags"><span class="tag">Tous âges</span><span class="tag w">Parc vallonné</span></div></div></div>
+
+  <div class="step"><div class="t">12h30</div><div class="c"><label><input type="checkbox" id="me3"><h3>Pique-nique et aire de jeux</h3></label>
+    <p>Pause longue : c'est le moment où le petit de 2 ans ½ peut faire sa sieste en poussette pendant que les grands continuent.</p></div></div>
+
+  <div class="step"><div class="t">14h00</div><div class="c"><label><input type="checkbox" id="me4"><h3>Deuxième boucle, au rythme des petits</h3></label>
+    <p>Mission pour les trois grandes (9, 9 et 11 ans) : tenir le plan et guider le groupe. Pour les deux petits (2 ans ½ et 3 ans ½) : choisir chacun « son » animal à retrouver.</p></div></div>
+
+  <div class="step"><div class="t">16h30</div><div class="c"><label><input type="checkbox" id="me5"><h3>Option : Festival des Lumières</h3></label>
+    <p>Animaux géants lumineux et jeux interactifs dans le parc, jusqu'au 3 janvier (à partir de 14 €). Beau à la tombée de la nuit, vers 17h. À garder seulement si les petits tiennent encore ; sinon retour et dodo dans la voiture.</p>
+    <div class="tags"><span class="tag">Facultatif</span><span class="tag w">Vérifier horaires et billet</span></div></div></div>
+
+  <details><summary>Plan B pluie</summary><ul>
+    <li>Échanger avec jeudi (Longchamp + J4, presque tout à l'abri) et faire le zoo le jour le plus sec.</li>
+  </ul></details>
+</section>
+
+<section class="day" id="jeudi">
+  <h2>Dinosaures le matin, grotte et luge l'après-midi</h2>
+  <p class="sub">Journée métro, volontairement finie tôt pour le réveillon.</p>
+  <div class="meteo"><div class="ico">🌬️</div><div class="big">Soleil et vent · 8° / 12° <span>· pluie 15 % · rafales 60 km/h</span></div><div class="verdict"><b>Pique-nique : oui à Longchamp</b> (parc abrité), <b class="no">non au J4</b> : bord de mer très venté, goûter dans un café.</div><div class="maj">Prévision Marseille relevée dimanche 27 déc. à midi</div></div>
+  <div class="note"><b>31 décembre :</b> les musées municipaux ferment leurs portes à 16h. Transports allégés en soirée : rentrer avant 17h.</div>
+  <div class="chips"><span class="chip sea">M1 → Cinq-Avenues–Longchamp puis Vieux-Port</span><span class="chip">Cosquer à réserver</span></div>
+
+  <div class="step"><div class="t">9h30</div><div class="c"><label><input type="checkbox" id="je1"><h3>Muséum d'histoire naturelle, Palais Longchamp</h3></label>
+    <p>Squelettes, animaux naturalisés, salle Provence : une heure suffit et tient très bien un petit. <b>Collections permanentes gratuites</b>, ouvert dès 9h.</p>
+    <div class="tags"><span class="tag">Tous âges</span><span class="tag">À l'abri</span></div></div></div>
+
+  <div class="step"><div class="t">10h45</div><div class="c"><label><input type="checkbox" id="je2"><h3>Fontaines et jeux du parc Longchamp</h3></label>
+    <p>Monter voir la cascade monumentale, puis aire de jeux dans le parc derrière le palais. Pique-nique sur place.</p>
+    <div class="tags"><span class="tag">Tous âges</span><span class="tag">Gratuit</span></div></div></div>
+
+  <div class="step"><div class="t">13h00</div><div class="c"><label><input type="checkbox" id="je3"><h3>Métro vers le Vieux-Port, marche jusqu'au J4</h3></label>
+    <p>Un quart d'heure à pied le long du quai, plat, parfait pour une sieste en poussette.</p></div></div>
+
+  <div class="step"><div class="t">14h00</div><div class="c"><label><input type="checkbox" id="je4"><h3>Dès 3 ans : la grotte Cosquer</h3></label>
+    <p>On embarque dans des petits modules qui parcourent la réplique de la grotte préhistorique engloutie, avec audioguide. Ouvert tous les jours. Les deux de 9 ans et la grande de 11 ans suivront l'audioguide ; à 3 ans ½ on peut entrer, assis contre un adulte (il fait sombre, le prévenir avant). Environ 19 € adulte, 11 € de 10 à 17 ans, 6 € de 6 à 9 ans, gratuit avant 6 ans.</p>
+    <div class="tags"><span class="tag">3 ans ½, 9 et 11 ans</span><span class="tag w">Interdit aux moins de 3 ans</span><span class="tag w">Créneau à réserver</span></div></div></div>
+
+  <div class="step"><div class="t">14h00</div><div class="c"><label><input type="checkbox" id="je5"><h3>Le petit de 2 ans ½ : luge et passerelles du Mucem</h3></label>
+    <p>Pendant ce temps, un seul adulte reste dehors avec lui (et avec le copain de 3 ans ½ s'il préfère ne pas entrer dans la grotte) : piste de luge et patinoire de Noël sur l'esplanade du J4, puis passerelle et remparts du fort Saint-Jean (accès extérieur gratuit, belle vue sur les bateaux).</p>
+    <div class="tags"><span class="tag">2–4 ans</span><span class="tag">Gratuit</span><span class="tag w">Horaires de la patinoire à vérifier</span></div></div></div>
+
+  <div class="step"><div class="t">15h45</div><div class="c"><label><input type="checkbox" id="je6"><h3>Tout le monde se retrouve, goûter face à la mer</h3></label>
+    <p>Un tour de luge pour les grands, puis retour en métro vers 16h30.</p></div></div>
+
+  <details><summary>Variante si personne n'a moins de 3 ans ce jour-là, ou s'il pleut</summary><ul>
+    <li>Le Mucem est ouvert (10h–19h, fermé seulement le mardi) avec des visites flash en famille pendant les vacances.</li>
+    <li>La galerie de la Méditerranée de Cosquer (animaux grandeur nature) est accessible sans faire la grotte.</li>
+  </ul></details>
+</section>
+
+<section class="day" id="vendredi">
+  <h2>Bord de mer et parc Borély</h2>
+  <p class="sub">Jour férié et veille de shabbat : du plein air, rien à réserver, retour tôt.</p>
+  <div class="meteo"><div class="ico">🌦️</div><div class="big">Bruine possible, fort vent · 8° / 12° <span>· pluie 30 % · rafales 69 km/h</span></div><div class="verdict"><b class="no">Pique-nique : non.</b> Prévoir un restaurant ouvert le 1er janvier, ou déjeuner à la maison.</div><div class="maj">Prévision Marseille relevée dimanche 27 déc. à midi</div></div>
+  <div class="note"><b>1er janvier :</b> musées municipaux fermés, métro en horaires réduits. <b>Shabbat :</b> allumage vers 16h50 à Marseille (heure à confirmer), d'où un retour prévu à 15h30.</div>
+  <div class="chips"><span class="chip sea">Voiture · 20 à 25 min</span><span class="chip">Vélos / trottinettes bienvenus</span></div>
+
+  <div class="step"><div class="t">10h00</div><div class="c"><label><input type="checkbox" id="ve1"><h3>Parc Borély</h3></label>
+    <p>Grand parc plat : canards et cygnes sur le lac, aires de jeux par tranches d'âge, allées idéales pour trottinettes et draisienne. Si le loueur est ouvert, tour en rosalie à pédales.</p>
+    <div class="tags"><span class="tag">Tous âges</span><span class="tag">Gratuit</span></div></div></div>
+
+  <div class="step"><div class="t">11h30</div><div class="c"><label><input type="checkbox" id="ve2"><h3>Plages du Prado</h3></label>
+    <p>À cinq minutes à pied du parc : ricochets, coquillages, cerfs-volants s'il y a du vent. Grandes pelouses pour un ballon.</p>
+    <div class="tags"><span class="tag">Tous âges</span><span class="tag">Prévoir un change</span></div></div></div>
+
+  <div class="step"><div class="t">12h30</div><div class="c"><label><input type="checkbox" id="ve3"><h3>Déjeuner au restaurant (ou pique-nique si le vent tombe)</h3></label>
+    <p>Vent fort annoncé : mieux vaut une table à l'abri. Beaucoup d'adresses sont fermées le 1er janvier : réserver la veille, ou préparer le repas jeudi pour déjeuner à la maison.</p></div></div>
+
+  <div class="step"><div class="t">13h30</div><div class="c"><label><input type="checkbox" id="ve4"><h3>Option grands : bout du monde à Callelongue</h3></label>
+    <p>Vingt minutes de route de plus jusqu'au petit port où la route s'arrête, à l'entrée des calanques. Courte balade sur les rochers pour les 9–11 ans pendant que les deux petits jouent sur le port, à éviter par fort mistral. Sinon, retour direct par la Corniche pour la vue.</p>
+    <div class="tags"><span class="tag">9–11 ans</span><span class="tag">Facultatif</span></div></div></div>
+
+  <div class="step"><div class="t">15h30</div><div class="c"><label><input type="checkbox" id="ve5"><h3>Retour à Saint-Barnabé</h3></label>
+    <p>Bain des enfants et préparation tranquille avant shabbat.</p></div></div>
+
+  <details><summary>Plan B pluie</summary><ul>
+    <li>Cosquer Méditerranée est ouvert les jours fériés (si pas fait jeudi).</li>
+    <li>Le Mucem ne ferme que le mardi, le 1er mai et le 25 décembre : à confirmer pour le 1er janvier avant d'y aller.</li>
+  </ul></details>
+</section>
+
+<style>
+.todo{margin-top:30px;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:14px 16px}
+.todo h2{font-size:18px;margin-bottom:8px}
+.todo label{display:flex;gap:10px;padding:6px 0;font-size:15px;cursor:pointer}
+.todo input{width:20px;height:20px;accent-color:var(--ok);flex:none;margin-top:2px}
+footer{color:var(--mut);font-size:13px;margin-top:18px}
+</style>
+<div class="todo">
+  <h2>À faire avant de partir</h2>
+  <label><input type="checkbox" id="td1">Réserver un créneau Cosquer pour jeudi vers 14h (tout le monde sauf le petit de 2 ans ½ et un adulte)</label>
+  <label><input type="checkbox" id="td2">Prendre les billets du zoo de La Barben pour mercredi</label>
+  <label><input type="checkbox" id="td3">Regarder la météo et le mistral lundi soir, échanger les jours si besoin</label>
+  <label><input type="checkbox" id="td4">Poussette + porte-bébé, bonnets, gants pour la luge</label>
+  <label><input type="checkbox" id="td5">Courses du pique-nique de vendredi faites jeudi</label>
+</div>
+<footer>Horaires et tarifs relevés fin décembre 2026 sur les sites des lieux et de l'office de tourisme ; les jours fériés, un coup d'œil au site officiel le matin même reste prudent. La météo affichée est une prévision figée au dimanche 27 décembre, elle ne se met pas à jour toute seule. Les cases cochées sont gardées sur cet appareil seulement.</footer>
+
+</main>
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  var days=['mardi','mercredi','jeudi','vendredi'],KEY='marseille-planning-v1',st={};
+  try{st=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){st={}}
+  function show(){
+    var h=location.hash.slice(1); if(days.indexOf(h)<0) h=days[0];
+    days.forEach(function(d){
+      document.getElementById(d).classList.toggle('on',d===h);
+      document.querySelector('nav a[data-d="'+d+'"]').classList.toggle('on',d===h);
+    });
+  }
+  function progress(){
+    days.forEach(function(d){
+      var b=document.querySelectorAll('#'+d+' .step input'),n=0;
+      b.forEach(function(x){if(x.checked)n++});
+      document.querySelector('nav a[data-d="'+d+'"] i').style.width=(b.length?100*n/b.length:0)+'%';
+    });
+  }
+  document.querySelectorAll('input[type=checkbox]').forEach(function(x){
+    if(st[x.id])x.checked=true;
+    var s=x.closest('.step'); if(s)s.classList.toggle('done',x.checked);
+    x.addEventListener('change',function(){
+      st[x.id]=x.checked; if(s)s.classList.toggle('done',x.checked);
+      try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}
+      progress();
+    });
+  });
+  document.querySelectorAll('nav a').forEach(function(a){
+    a.addEventListener('click',function(e){e.preventDefault();location.hash=a.dataset.d;show();window.scrollTo(0,0)});
+  });
+  addEventListener('hashchange',show); show(); progress();
+})();
+</script>
+</body>
+</html>
