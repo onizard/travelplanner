@@ -25,8 +25,10 @@ h1{font-size:30px;line-height:1.15;margin:6px 0 8px;font-weight:800}
 .lead{color:var(--mut)}
 .base{margin-top:14px;background:var(--sea2);border-radius:14px;padding:12px 14px;font-size:14.5px}
 .base b{color:var(--sea)}
+.hero{display:block;width:100%;height:auto;border-radius:16px;margin-bottom:16px}
 </style>
 <header>
+  <img class="hero" src="img/bandeau-accueil.jpg" alt="Le Vieux-Port de Marseille" width="1200" height="400">
   <div class="kicker">29 décembre → 1er janvier</div>
   <h1>Marseille en famille, de 2 ans ½ à 11 ans</h1>
   <p class="lead">Quatre journées au départ de Saint-Barnabé, une grosse sortie par jour, sieste possible en poussette ou en voiture, et un vendredi court pour être rentrés avant shabbat.</p>
@@ -69,6 +71,8 @@ section.day{padding-top:18px}
 .tag{font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:6px;background:var(--sea2);color:var(--sea)}
 .tag.w{background:var(--warn2);color:var(--warn)}
 .step.done .c{opacity:.55}.step.done h3{text-decoration:line-through}
+.pic{display:block;width:calc(100% + 28px);max-width:none;height:auto;margin:-12px -14px 12px;border-radius:14px 14px 0 0}
+.vig{float:right;width:64px;height:64px;border-radius:12px;margin:0 0 6px 10px}
 .meteo{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:center;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:14px}
 .meteo .ico{font-size:34px;line-height:1;grid-row:span 2}
 .meteo .big{font-weight:800;font-size:16.5px}
@@ -90,22 +94,22 @@ details li{margin:4px 0}
   <div class="meteo"><div class="ico">☀️</div><div class="big">Grand soleil · 7° / 15° <span>· pluie 0 % · rafales 29 km/h</span></div><div class="verdict"><b>Pique-nique : oui.</b> La plus belle journée de la semaine, vent faible.</div><div class="maj">Prévision Marseille relevée dimanche 27 déc. à midi</div></div>
   <div class="chips"><span class="chip sea">Métro M1 → Vieux-Port</span><span class="chip">Poussette OK</span><span class="chip">Budget léger</span></div>
 
-  <div class="step"><div class="t">9h45</div><div class="c"><label><input type="checkbox" id="ma1"><h3>Métro jusqu'au Vieux-Port, marché aux poissons</h3></label>
+  <div class="step"><div class="t">9h45</div><div class="c"><img class="vig" src="img/vignette-metro.jpg" alt="" width="200" height="200" loading="lazy"><label><input type="checkbox" id="ma1"><h3>Métro jusqu'au Vieux-Port, marché aux poissons</h3></label>
     <p>Arrivée sous l'ombrière-miroir : les petits adorent se voir à l'envers au plafond. Les pêcheurs vendent sur le quai le matin.</p>
     <div class="tags"><span class="tag">Tous âges</span><span class="tag">Gratuit</span></div></div></div>
 
-  <div class="step"><div class="t">10h30</div><div class="c"><label><input type="checkbox" id="ma2"><h3>Petit train jusqu'à Notre-Dame de la Garde</h3></label>
+  <div class="step"><div class="t">10h30</div><div class="c"><img class="pic" src="img/mardi-petit-train.jpg" alt="Petit train qui monte vers la basilique" width="800" height="533" loading="lazy"><label><input type="checkbox" id="ma2"><h3>Petit train jusqu'à Notre-Dame de la Garde</h3></label>
     <p>Départ quai du Port. Le circuit passe par les forts, le vallon des Auffes et la Corniche, puis monte au plus beau panorama de la ville (arrêt de 20 min minimum en haut, retour par un train suivant). Comptez 1h15 à 1h30. <b>11 € adulte, 6 € enfant.</b> En hiver, un départ environ toutes les 40 min.</p>
     <div class="tags"><span class="tag">Tous âges</span><span class="tag">Évite la montée à pied</span><span class="tag w">Couvrir les enfants : mistral en haut</span></div></div></div>
 
-  <div class="step"><div class="t">12h30</div><div class="c"><label><input type="checkbox" id="ma3"><h3>Déjeuner autour du port</h3></label>
+  <div class="step"><div class="t">12h30</div><div class="c"><img class="vig" src="img/vignette-pique-nique.jpg" alt="" width="200" height="200" loading="lazy"><label><input type="checkbox" id="ma3"><h3>Déjeuner autour du port</h3></label>
     <p>Pique-nique sur les bancs du quai s'il fait beau, ou à l'abri côté cours Estienne-d'Orves (piéton, les enfants peuvent courir).</p></div></div>
 
-  <div class="step"><div class="t">14h00</div><div class="c"><label><input type="checkbox" id="ma4"><h3>Foire aux santons et marché de Noël</h3></label>
+  <div class="step"><div class="t">14h00</div><div class="c"><img class="pic" src="img/mardi-santons.jpg" alt="Étal de santons provençaux" width="800" height="533" loading="lazy"><label><input type="checkbox" id="ma4"><h3>Foire aux santons et marché de Noël</h3></label>
     <p>Sur le quai du Port, ouverts de 10h à 19h jusqu'au 3 janvier. Défi pour les grands : retrouver le pêcheur, le boulanger, le ravi… et choisir un santon souvenir chacun.</p>
     <div class="tags"><span class="tag">Tous âges</span><span class="tag">Entrée gratuite</span></div></div></div>
 
-  <div class="step"><div class="t">15h00</div><div class="c"><label><input type="checkbox" id="ma5"><h3>Le Panier et la Vieille Charité</h3></label>
+  <div class="step"><div class="t">15h00</div><div class="c"><img class="pic" src="img/mardi-ruelle.jpg" alt="Ruelle colorée en escalier" width="800" height="533" loading="lazy"><label><input type="checkbox" id="ma5"><h3>Le Panier et la Vieille Charité</h3></label>
     <p>Ruelles colorées, street art à chercher, glace ou navette en route. Ça monte : porte-bébé plus pratique que la poussette pour le petit, ou sieste en poussette en restant sur le quai. Retour métro vers 16h30.</p>
     <div class="tags"><span class="tag">Dès 4-5 ans à pied</span><span class="tag w">Escaliers</span></div></div></div>
 
@@ -124,17 +128,17 @@ details li{margin:4px 0}
   <div class="step"><div class="t">9h30</div><div class="c"><label><input type="checkbox" id="me1"><h3>Départ de Saint-Barnabé</h3></label>
     <p>Direction Salon-de-Provence / Pélissanne. Emporter bonnets, goûter et de quoi pique-niquer.</p></div></div>
 
-  <div class="step"><div class="t">10h30</div><div class="c"><label><input type="checkbox" id="me2"><h3>Matinée au zoo</h3></label>
+  <div class="step"><div class="t">10h30</div><div class="c"><img class="pic" src="img/mercredi-zoo-animaux.jpg" alt="Girafe, éléphant et lion" width="800" height="533" loading="lazy"><label><input type="checkbox" id="me2"><h3>Matinée au zoo</h3></label>
     <p>Ouvert tous les jours de l'année. Commencer par les grands animaux (girafes, éléphants, fauves) tant que tout le monde a des jambes. Par temps froid, certains animaux restent à l'intérieur.</p>
     <div class="tags"><span class="tag">Tous âges</span><span class="tag w">Parc vallonné</span></div></div></div>
 
-  <div class="step"><div class="t">12h30</div><div class="c"><label><input type="checkbox" id="me3"><h3>Pique-nique et aire de jeux</h3></label>
+  <div class="step"><div class="t">12h30</div><div class="c"><img class="vig" src="img/vignette-pique-nique.jpg" alt="" width="200" height="200" loading="lazy"><label><input type="checkbox" id="me3"><h3>Pique-nique et aire de jeux</h3></label>
     <p>Pause longue : c'est le moment où le petit de 2 ans ½ peut faire sa sieste en poussette pendant que les grands continuent.</p></div></div>
 
   <div class="step"><div class="t">14h00</div><div class="c"><label><input type="checkbox" id="me4"><h3>Deuxième boucle, au rythme des petits</h3></label>
     <p>Mission pour les trois grandes (9, 9 et 11 ans) : tenir le plan et guider le groupe. Pour les deux petits (2 ans ½ et 3 ans ½) : choisir chacun « son » animal à retrouver.</p></div></div>
 
-  <div class="step"><div class="t">16h30</div><div class="c"><label><input type="checkbox" id="me5"><h3>Option : Festival des Lumières</h3></label>
+  <div class="step"><div class="t">16h30</div><div class="c"><img class="pic" src="img/mercredi-lanternes.jpg" alt="Animaux en lanternes lumineuses" width="800" height="533" loading="lazy"><label><input type="checkbox" id="me5"><h3>Option : Festival des Lumières</h3></label>
     <p>Animaux géants lumineux et jeux interactifs dans le parc, jusqu'au 3 janvier (à partir de 14 €). Beau à la tombée de la nuit, vers 17h. À garder seulement si les petits tiennent encore ; sinon retour et dodo dans la voiture.</p>
     <div class="tags"><span class="tag">Facultatif</span><span class="tag w">Vérifier horaires et billet</span></div></div></div>
 
@@ -150,22 +154,22 @@ details li{margin:4px 0}
   <div class="note"><b>31 décembre :</b> les musées municipaux ferment leurs portes à 16h. Transports allégés en soirée : rentrer avant 17h.</div>
   <div class="chips"><span class="chip sea">M1 → Cinq-Avenues–Longchamp puis Vieux-Port</span><span class="chip">Cosquer à réserver</span></div>
 
-  <div class="step"><div class="t">9h30</div><div class="c"><label><input type="checkbox" id="je1"><h3>Muséum d'histoire naturelle, Palais Longchamp</h3></label>
+  <div class="step"><div class="t">9h30</div><div class="c"><img class="pic" src="img/jeudi-dinosaure.jpg" alt="Squelette de dinosaure au musée" width="800" height="533" loading="lazy"><label><input type="checkbox" id="je1"><h3>Muséum d'histoire naturelle, Palais Longchamp</h3></label>
     <p>Squelettes, animaux naturalisés, salle Provence : une heure suffit et tient très bien un petit. <b>Collections permanentes gratuites</b>, ouvert dès 9h.</p>
     <div class="tags"><span class="tag">Tous âges</span><span class="tag">À l'abri</span></div></div></div>
 
-  <div class="step"><div class="t">10h45</div><div class="c"><label><input type="checkbox" id="je2"><h3>Fontaines et jeux du parc Longchamp</h3></label>
+  <div class="step"><div class="t">10h45</div><div class="c"><img class="pic" src="img/jeudi-fontaine-longchamp.jpg" alt="Fontaine et colonnade" width="800" height="533" loading="lazy"><label><input type="checkbox" id="je2"><h3>Fontaines et jeux du parc Longchamp</h3></label>
     <p>Monter voir la cascade monumentale, puis aire de jeux dans le parc derrière le palais. Pique-nique sur place.</p>
     <div class="tags"><span class="tag">Tous âges</span><span class="tag">Gratuit</span></div></div></div>
 
-  <div class="step"><div class="t">13h00</div><div class="c"><label><input type="checkbox" id="je3"><h3>Métro vers le Vieux-Port, marche jusqu'au J4</h3></label>
+  <div class="step"><div class="t">13h00</div><div class="c"><img class="vig" src="img/vignette-poussette.jpg" alt="" width="200" height="200" loading="lazy"><label><input type="checkbox" id="je3"><h3>Métro vers le Vieux-Port, marche jusqu'au J4</h3></label>
     <p>Un quart d'heure à pied le long du quai, plat, parfait pour une sieste en poussette.</p></div></div>
 
-  <div class="step"><div class="t">14h00</div><div class="c"><label><input type="checkbox" id="je4"><h3>Dès 3 ans : la grotte Cosquer</h3></label>
+  <div class="step"><div class="t">14h00</div><div class="c"><img class="pic" src="img/jeudi-grotte.jpg" alt="Peintures préhistoriques dans une grotte" width="800" height="533" loading="lazy"><label><input type="checkbox" id="je4"><h3>Dès 3 ans : la grotte Cosquer</h3></label>
     <p>On embarque dans des petits modules qui parcourent la réplique de la grotte préhistorique engloutie, avec audioguide. Ouvert tous les jours. Les deux de 9 ans et la grande de 11 ans suivront l'audioguide ; à 3 ans ½ on peut entrer, assis contre un adulte (il fait sombre, le prévenir avant). Environ 19 € adulte, 11 € de 10 à 17 ans, 6 € de 6 à 9 ans, gratuit avant 6 ans.</p>
     <div class="tags"><span class="tag">3 ans ½, 9 et 11 ans</span><span class="tag w">Interdit aux moins de 3 ans</span><span class="tag w">Créneau à réserver</span></div></div></div>
 
-  <div class="step"><div class="t">14h00</div><div class="c"><label><input type="checkbox" id="je5"><h3>Le petit de 2 ans ½ : luge et passerelles du Mucem</h3></label>
+  <div class="step"><div class="t">14h00</div><div class="c"><img class="pic" src="img/jeudi-luge-j4.jpg" alt="Enfants en luge au bord de la mer" width="800" height="533" loading="lazy"><label><input type="checkbox" id="je5"><h3>Le petit de 2 ans ½ : luge et passerelles du Mucem</h3></label>
     <p>Pendant ce temps, un seul adulte reste dehors avec lui (et avec le copain de 3 ans ½ s'il préfère ne pas entrer dans la grotte) : piste de luge et patinoire de Noël sur l'esplanade du J4, puis passerelle et remparts du fort Saint-Jean (accès extérieur gratuit, belle vue sur les bateaux).</p>
     <div class="tags"><span class="tag">2–4 ans</span><span class="tag">Gratuit</span><span class="tag w">Horaires de la patinoire à vérifier</span></div></div></div>
 
@@ -185,22 +189,22 @@ details li{margin:4px 0}
   <div class="note"><b>1er janvier :</b> musées municipaux fermés, métro en horaires réduits. <b>Shabbat :</b> allumage vers 16h50 à Marseille (heure à confirmer), d'où un retour prévu à 15h30.</div>
   <div class="chips"><span class="chip sea">Voiture · 20 à 25 min</span><span class="chip">Vélos / trottinettes bienvenus</span></div>
 
-  <div class="step"><div class="t">10h00</div><div class="c"><label><input type="checkbox" id="ve1"><h3>Parc Borély</h3></label>
+  <div class="step"><div class="t">10h00</div><div class="c"><img class="pic" src="img/vendredi-lac-parc.jpg" alt="Lac du parc avec cygnes et rosalie" width="800" height="533" loading="lazy"><label><input type="checkbox" id="ve1"><h3>Parc Borély</h3></label>
     <p>Grand parc plat : canards et cygnes sur le lac, aires de jeux par tranches d'âge, allées idéales pour trottinettes et draisienne. Si le loueur est ouvert, tour en rosalie à pédales.</p>
     <div class="tags"><span class="tag">Tous âges</span><span class="tag">Gratuit</span></div></div></div>
 
-  <div class="step"><div class="t">11h30</div><div class="c"><label><input type="checkbox" id="ve2"><h3>Plages du Prado</h3></label>
+  <div class="step"><div class="t">11h30</div><div class="c"><img class="pic" src="img/vendredi-plage-hiver.jpg" alt="Cerfs-volants sur la plage en hiver" width="800" height="533" loading="lazy"><label><input type="checkbox" id="ve2"><h3>Plages du Prado</h3></label>
     <p>À cinq minutes à pied du parc : ricochets, coquillages, cerfs-volants s'il y a du vent. Grandes pelouses pour un ballon.</p>
     <div class="tags"><span class="tag">Tous âges</span><span class="tag">Prévoir un change</span></div></div></div>
 
-  <div class="step"><div class="t">12h30</div><div class="c"><label><input type="checkbox" id="ve3"><h3>Déjeuner au restaurant (ou pique-nique si le vent tombe)</h3></label>
+  <div class="step"><div class="t">12h30</div><div class="c"><img class="vig" src="img/vignette-parapluie.jpg" alt="" width="200" height="200" loading="lazy"><label><input type="checkbox" id="ve3"><h3>Déjeuner au restaurant (ou pique-nique si le vent tombe)</h3></label>
     <p>Vent fort annoncé : mieux vaut une table à l'abri. Beaucoup d'adresses sont fermées le 1er janvier : réserver la veille, ou préparer le repas jeudi pour déjeuner à la maison.</p></div></div>
 
-  <div class="step"><div class="t">13h30</div><div class="c"><label><input type="checkbox" id="ve4"><h3>Option grands : bout du monde à Callelongue</h3></label>
+  <div class="step"><div class="t">13h30</div><div class="c"><img class="pic" src="img/vendredi-petit-port.jpg" alt="Petit port au pied des falaises" width="800" height="533" loading="lazy"><label><input type="checkbox" id="ve4"><h3>Option grands : bout du monde à Callelongue</h3></label>
     <p>Vingt minutes de route de plus jusqu'au petit port où la route s'arrête, à l'entrée des calanques. Courte balade sur les rochers pour les 9–11 ans pendant que les deux petits jouent sur le port, à éviter par fort mistral. Sinon, retour direct par la Corniche pour la vue.</p>
     <div class="tags"><span class="tag">9–11 ans</span><span class="tag">Facultatif</span></div></div></div>
 
-  <div class="step"><div class="t">15h30</div><div class="c"><label><input type="checkbox" id="ve5"><h3>Retour à Saint-Barnabé</h3></label>
+  <div class="step"><div class="t">15h30</div><div class="c"><img class="vig" src="img/vignette-bougies.jpg" alt="" width="200" height="200" loading="lazy"><label><input type="checkbox" id="ve5"><h3>Retour à Saint-Barnabé</h3></label>
     <p>Bain des enfants et préparation tranquille avant shabbat.</p></div></div>
 
   <details><summary>Plan B pluie</summary><ul>
