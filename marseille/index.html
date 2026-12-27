@@ -67,6 +67,10 @@ section.day{padding-top:18px}
 .step h3{font-size:16.5px;line-height:1.3}
 .step p{font-size:14.5px;color:var(--mut);margin-top:6px}
 .step p b{color:var(--ink)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:14px;padding:8px 14px;border-radius:10px;background:var(--sea);color:var(--bg)}
+.btn::after{content:" ↗"}
+.btn.alt{background:transparent;color:var(--sea);border:1.5px solid var(--sea);padding:6.5px 12px}
 .tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
 .tag{font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:6px;background:var(--sea2);color:var(--sea)}
 .tag.w{background:var(--warn2);color:var(--warn)}
@@ -99,7 +103,8 @@ details li{margin:4px 0}
     <div class="tags"><span class="tag">Tous âges</span><span class="tag">Gratuit</span></div></div></div>
 
   <div class="step"><div class="t">10h30</div><div class="c"><img class="pic" src="img/mardi-petit-train.jpg" alt="Petit train qui monte vers la basilique" width="800" height="533" loading="lazy"><label><input type="checkbox" id="ma2"><h3>Petit train jusqu'à Notre-Dame de la Garde</h3></label>
-    <p>Départ quai du Port. Le circuit passe par les forts, le vallon des Auffes et la Corniche, puis monte au plus beau panorama de la ville (arrêt de 20 min minimum en haut, retour par un train suivant). Comptez 1h15 à 1h30. <b>11 € adulte, 6 € enfant.</b> En hiver, un départ environ toutes les 40 min.</p>
+    <p>Départ quai du Port. Le circuit passe par les forts, le vallon des Auffes et la Corniche, puis monte au plus beau panorama de la ville (arrêt de 20 min minimum en haut, retour par un train suivant). Comptez 1h15 à 1h30. <b>11 € adulte, 6 € enfant.</b> En hiver, un départ environ toutes les 40 min. Pas de réservation : les billets s'achètent à bord ou à l'office de tourisme.</p>
+    <div class="links"><a class="btn alt" href="https://www.petit-train-marseille.com" target="_blank" rel="noopener">Horaires du petit train</a></div>
     <div class="tags"><span class="tag">Tous âges</span><span class="tag">Évite la montée à pied</span><span class="tag w">Couvrir les enfants : mistral en haut</span></div></div></div>
 
   <div class="step"><div class="t">12h30</div><div class="c"><img class="vig" src="img/vignette-pique-nique.jpg" alt="" width="200" height="200" loading="lazy"><label><input type="checkbox" id="ma3"><h3>Déjeuner autour du port</h3></label>
@@ -129,7 +134,8 @@ details li{margin:4px 0}
     <p>Direction Salon-de-Provence / Pélissanne. Emporter bonnets, goûter et de quoi pique-niquer.</p></div></div>
 
   <div class="step"><div class="t">10h30</div><div class="c"><img class="pic" src="img/mercredi-zoo-animaux.jpg" alt="Girafe, éléphant et lion" width="800" height="533" loading="lazy"><label><input type="checkbox" id="me2"><h3>Matinée au zoo</h3></label>
-    <p>Ouvert tous les jours de l'année. Commencer par les grands animaux (girafes, éléphants, fauves) tant que tout le monde a des jambes. Par temps froid, certains animaux restent à l'intérieur.</p>
+    <p>Ouvert tous les jours de 10h à 17h30. Commencer par les grands animaux (girafes, éléphants, fauves) tant que tout le monde a des jambes. Par temps froid, certains animaux restent à l'intérieur.</p>
+    <div class="links"><a class="btn" href="https://billetterie.parcanimalierlabarben.com/" target="_blank" rel="noopener">Réserver le zoo</a><a class="btn alt" href="https://www.parcanimalierlabarben.com/" target="_blank" rel="noopener">Site du parc</a></div>
     <div class="tags"><span class="tag">Tous âges</span><span class="tag w">Parc vallonné</span></div></div></div>
 
   <div class="step"><div class="t">12h30</div><div class="c"><img class="vig" src="img/vignette-pique-nique.jpg" alt="" width="200" height="200" loading="lazy"><label><input type="checkbox" id="me3"><h3>Pique-nique et aire de jeux</h3></label>
@@ -138,9 +144,10 @@ details li{margin:4px 0}
   <div class="step"><div class="t">14h00</div><div class="c"><label><input type="checkbox" id="me4"><h3>Deuxième boucle, au rythme des petits</h3></label>
     <p>Mission pour les trois grandes (9, 9 et 11 ans) : tenir le plan et guider le groupe. Pour les deux petits (2 ans ½ et 3 ans ½) : choisir chacun « son » animal à retrouver.</p></div></div>
 
-  <div class="step"><div class="t">16h30</div><div class="c"><img class="pic" src="img/mercredi-lanternes.jpg" alt="Animaux en lanternes lumineuses" width="800" height="533" loading="lazy"><label><input type="checkbox" id="me5"><h3>Option : Festival des Lumières</h3></label>
-    <p>Animaux géants lumineux et jeux interactifs dans le parc, jusqu'au 3 janvier (à partir de 14 €). Beau à la tombée de la nuit, vers 17h. À garder seulement si les petits tiennent encore ; sinon retour et dodo dans la voiture.</p>
-    <div class="tags"><span class="tag">Facultatif</span><span class="tag w">Vérifier horaires et billet</span></div></div></div>
+  <div class="step"><div class="t">17h45</div><div class="c"><img class="pic" src="img/mercredi-lanternes.jpg" alt="Animaux en lanternes lumineuses" width="800" height="533" loading="lazy"><label><input type="checkbox" id="me5"><h3>Option : Festival des Lumières</h3></label>
+    <p>Animaux géants lumineux et jeux interactifs dans le parc, tous les soirs de 17h45 à 21h30 jusqu'au 3 janvier. Billet combiné journée + festival : 34 € adulte, 25 € enfant, gratuit avant 3 ans. Le parc ferme à 17h30, le festival enchaîne juste après : à garder seulement si les petits tiennent encore, sinon retour et dodo dans la voiture.</p>
+    <div class="links"><a class="btn" href="https://billetterie.parcanimalierlabarben.com/" target="_blank" rel="noopener">Réserver le festival</a></div>
+    <div class="tags"><span class="tag">Facultatif</span><span class="tag w">Billet à part ou combiné</span></div></div></div>
 
   <details><summary>Plan B pluie</summary><ul>
     <li>Échanger avec jeudi (Longchamp + J4, presque tout à l'abri) et faire le zoo le jour le plus sec.</li>
@@ -156,6 +163,7 @@ details li{margin:4px 0}
 
   <div class="step"><div class="t">9h30</div><div class="c"><img class="pic" src="img/jeudi-dinosaure.jpg" alt="Squelette de dinosaure au musée" width="800" height="533" loading="lazy"><label><input type="checkbox" id="je1"><h3>Muséum d'histoire naturelle, Palais Longchamp</h3></label>
     <p>Squelettes, animaux naturalisés, salle Provence : une heure suffit et tient très bien un petit. <b>Collections permanentes gratuites</b>, ouvert dès 9h.</p>
+    <div class="links"><a class="btn alt" href="https://musees.marseille.fr/" target="_blank" rel="noopener">Infos Muséum</a></div>
     <div class="tags"><span class="tag">Tous âges</span><span class="tag">À l'abri</span></div></div></div>
 
   <div class="step"><div class="t">10h45</div><div class="c"><img class="pic" src="img/jeudi-fontaine-longchamp.jpg" alt="Fontaine et colonnade" width="800" height="533" loading="lazy"><label><input type="checkbox" id="je2"><h3>Fontaines et jeux du parc Longchamp</h3></label>
@@ -167,6 +175,7 @@ details li{margin:4px 0}
 
   <div class="step"><div class="t">14h00</div><div class="c"><img class="pic" src="img/jeudi-grotte.jpg" alt="Peintures préhistoriques dans une grotte" width="800" height="533" loading="lazy"><label><input type="checkbox" id="je4"><h3>Dès 3 ans : la grotte Cosquer</h3></label>
     <p>On embarque dans des petits modules qui parcourent la réplique de la grotte préhistorique engloutie, avec audioguide. Ouvert tous les jours. Les deux de 9 ans et la grande de 11 ans suivront l'audioguide ; à 3 ans ½ on peut entrer, assis contre un adulte (il fait sombre, le prévenir avant). Environ 19 € adulte, 11 € de 10 à 17 ans, 6 € de 6 à 9 ans, gratuit avant 6 ans.</p>
+    <div class="links"><a class="btn" href="https://www.grotte-cosquer.com/billetterie/" target="_blank" rel="noopener">Réserver Cosquer</a></div>
     <div class="tags"><span class="tag">3 ans ½, 9 et 11 ans</span><span class="tag w">Interdit aux moins de 3 ans</span><span class="tag w">Créneau à réserver</span></div></div></div>
 
   <div class="step"><div class="t">14h00</div><div class="c"><img class="pic" src="img/jeudi-luge-j4.jpg" alt="Enfants en luge au bord de la mer" width="800" height="533" loading="lazy"><label><input type="checkbox" id="je5"><h3>Le petit de 2 ans ½ : luge et passerelles du Mucem</h3></label>
@@ -177,7 +186,7 @@ details li{margin:4px 0}
     <p>Un tour de luge pour les grands, puis retour en métro vers 16h30.</p></div></div>
 
   <details><summary>Variante si personne n'a moins de 3 ans ce jour-là, ou s'il pleut</summary><ul>
-    <li>Le Mucem est ouvert (10h–19h, fermé seulement le mardi) avec des visites flash en famille pendant les vacances.</li>
+    <li>Le Mucem est ouvert (10h–19h, fermé seulement le mardi) avec des visites flash en famille pendant les vacances : <a href="https://www.mucem.org" target="_blank" rel="noopener">mucem.org</a>.</li>
     <li>La galerie de la Méditerranée de Cosquer (animaux grandeur nature) est accessible sans faire la grotte.</li>
   </ul></details>
 </section>
@@ -222,8 +231,8 @@ footer{color:var(--mut);font-size:13px;margin-top:18px}
 </style>
 <div class="todo">
   <h2>À faire avant de partir</h2>
-  <label><input type="checkbox" id="td1">Réserver un créneau Cosquer pour jeudi vers 14h (tout le monde sauf le petit de 2 ans ½ et un adulte)</label>
-  <label><input type="checkbox" id="td2">Prendre les billets du zoo de La Barben pour mercredi</label>
+  <label><input type="checkbox" id="td1"><span>Réserver un créneau Cosquer pour jeudi vers 14h (tout le monde sauf le petit de 2 ans ½ et un adulte) · <a href="https://www.grotte-cosquer.com/billetterie/" target="_blank" rel="noopener">billetterie</a></span></label>
+  <label><input type="checkbox" id="td2"><span>Prendre les billets du zoo de La Barben pour mercredi · <a href="https://billetterie.parcanimalierlabarben.com/" target="_blank" rel="noopener">billetterie</a></span></label>
   <label><input type="checkbox" id="td3">Regarder la météo et le mistral lundi soir, échanger les jours si besoin</label>
   <label><input type="checkbox" id="td4">Poussette + porte-bébé, bonnets, gants pour la luge</label>
   <label><input type="checkbox" id="td5">Courses du pique-nique de vendredi faites jeudi</label>
