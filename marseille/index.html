@@ -73,6 +73,7 @@ section.day{padding-top:18px}
 .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .btn{display:inline-block;text-decoration:none;font-weight:700;font-size:14px;padding:8px 14px;border-radius:10px;background:var(--sea);color:var(--bg)}
 .btn::after{content:" ↗"}
+.btn.iti::before{content:"📍 "}
 .btn.alt{background:transparent;color:var(--sea);border:1.5px solid var(--sea);padding:6.5px 12px}
 .tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
 .tag{font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:6px;background:var(--sea2);color:var(--sea)}
@@ -111,22 +112,26 @@ details li{margin:4px 0}
 
   <div class="step"><div class="t">9h45</div><div class="c"><img class="vig" src="img/vignette-metro.jpg" alt="" width="200" height="200" loading="lazy"><label><input type="checkbox" id="ma1"><h3>Métro jusqu'au Vieux-Port, marché aux poissons</h3></label>
     <details class="more"><summary>Infos</summary><p>Arrivée sous l'ombrière-miroir : les petits adorent se voir à l'envers au plafond. Les pêcheurs vendent sur le quai le matin.</p></details>
+    <div class="links"><a class="btn alt iti" href="https://www.google.com/maps/dir/?api=1&amp;destination=Vieux-Port%2C%20Marseille" target="_blank" rel="noopener">Itinéraire</a></div>
     <div class="tags"><span class="tag">Tous âges</span><span class="tag">Gratuit</span></div></div></div>
 
   <div class="step"><div class="t">10h30</div><div class="c"><img class="pic" src="img/mardi-petit-train.jpg" alt="Petit train qui monte vers la basilique" width="800" height="533" loading="lazy"><label><input type="checkbox" id="ma2"><h3>Petit train jusqu'à Notre-Dame de la Garde</h3></label>
     <details class="more"><summary>Infos</summary><p>Départ quai du Port. Le circuit passe par les forts, le vallon des Auffes et la Corniche, puis monte au plus beau panorama de la ville (arrêt de 20 min minimum en haut, retour par un train suivant). Comptez 1h15 à 1h30. <b>11 € adulte, 6 € enfant.</b> En hiver, un départ environ toutes les 40 min. Pas de réservation : les billets s'achètent à bord ou à l'office de tourisme.</p></details>
-    <div class="links"><a class="btn alt" href="https://www.petit-train-marseille.com" target="_blank" rel="noopener">Horaires du petit train</a></div>
+    <div class="links"><a class="btn alt iti" href="https://www.google.com/maps/dir/?api=1&amp;destination=Petit%20Train%20de%20Marseille%2C%20174%20Quai%20du%20Port%2C%2013002%20Marseille" target="_blank" rel="noopener">Itinéraire</a><a class="btn alt" href="https://www.petit-train-marseille.com" target="_blank" rel="noopener">Horaires du petit train</a></div>
     <div class="tags"><span class="tag">Tous âges</span><span class="tag">Évite la montée à pied</span><span class="tag w">Couvrir les enfants : mistral en haut</span></div></div></div>
 
   <div class="step"><div class="t">12h30</div><div class="c"><img class="vig" src="img/vignette-pique-nique.jpg" alt="" width="200" height="200" loading="lazy"><label><input type="checkbox" id="ma3"><h3>Déjeuner autour du port</h3></label>
-    <details class="more"><summary>Infos</summary><p>Pique-nique sur les bancs du quai s'il fait beau, ou à l'abri côté cours Estienne-d'Orves (piéton, les enfants peuvent courir).</p></details></div></div>
+    <details class="more"><summary>Infos</summary><p>Pique-nique sur les bancs du quai s'il fait beau, ou à l'abri côté cours Estienne-d'Orves (piéton, les enfants peuvent courir).</p></details>
+    <div class="links"><a class="btn alt iti" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cours%20Honor%C3%A9%20d%27Estienne%20d%27Orves%2C%20Marseille" target="_blank" rel="noopener">Itinéraire</a></div></div></div>
 
   <div class="step"><div class="t">14h00</div><div class="c"><img class="pic" src="img/mardi-santons.jpg" alt="Étal de santons provençaux" width="800" height="533" loading="lazy"><label><input type="checkbox" id="ma4"><h3>Foire aux santons et marché de Noël</h3></label>
     <details class="more"><summary>Infos</summary><p>Tous deux ouverts tous les jours jusqu'au 3 janvier, à quelques pas l'un de l'autre : la foire aux santons sur le quai du Port (10h–19h), le marché de Noël sur le quai de la Fraternité, au fond du Vieux-Port (10h30–20h). Défi pour les grands : retrouver le pêcheur, le boulanger, le ravi… et choisir un santon souvenir chacun.</p></details>
+    <div class="links"><a class="btn alt iti" href="https://www.google.com/maps/dir/?api=1&amp;destination=Quai%20du%20Port%2C%2013002%20Marseille" target="_blank" rel="noopener">Itinéraire</a></div>
     <div class="tags"><span class="tag">Tous âges</span><span class="tag">Entrée gratuite</span></div></div></div>
 
   <div class="step"><div class="t">15h00</div><div class="c"><img class="pic" src="img/mardi-ruelle.jpg" alt="Ruelle colorée en escalier" width="800" height="533" loading="lazy"><label><input type="checkbox" id="ma5"><h3>Le Panier et la Vieille Charité</h3></label>
     <details class="more"><summary>Infos</summary><p>Ruelles colorées, street art à chercher, glace ou navette en route. Ça monte : porte-bébé plus pratique que la poussette pour le petit, ou sieste en poussette en restant sur le quai. Retour métro vers 16h30.</p></details>
+    <div class="links"><a class="btn alt iti" href="https://www.google.com/maps/dir/?api=1&amp;destination=Centre%20de%20la%20Vieille%20Charit%C3%A9%2C%20Marseille" target="_blank" rel="noopener">Itinéraire</a></div>
     <div class="tags"><span class="tag">Dès 4-5 ans à pied</span><span class="tag w">Escaliers</span></div></div></div>
 
   <details><summary>Plan B pluie ou mistral</summary><ul>
@@ -146,7 +151,7 @@ details li{margin:4px 0}
 
   <div class="step"><div class="t">10h30</div><div class="c"><img class="pic" src="img/mercredi-zoo-animaux.jpg" alt="Girafe, éléphant et lion" width="800" height="533" loading="lazy"><label><input type="checkbox" id="me2"><h3>Matinée au zoo</h3></label>
     <details class="more"><summary>Infos</summary><p>Ouvert tous les jours de 10h à 17h30. Commencer par les grands animaux (girafes, éléphants, fauves) tant que tout le monde a des jambes. Par temps froid, certains animaux restent à l'intérieur.</p></details>
-    <div class="links"><a class="btn" href="https://billetterie.parcanimalierlabarben.com/" target="_blank" rel="noopener">Réserver le zoo</a><a class="btn alt" href="https://www.parcanimalierlabarben.com/" target="_blank" rel="noopener">Site du parc</a></div>
+    <div class="links"><a class="btn alt iti" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parc%20animalier%20de%20La%20Barben%2C%202605%20Route%20du%20Ch%C3%A2teau%2C%2013330%20La%20Barben" target="_blank" rel="noopener">Itinéraire</a><a class="btn" href="https://billetterie.parcanimalierlabarben.com/" target="_blank" rel="noopener">Réserver le zoo</a><a class="btn alt" href="https://www.parcanimalierlabarben.com/" target="_blank" rel="noopener">Site du parc</a></div>
     <div class="tags"><span class="tag">Tous âges</span><span class="tag w">Parc vallonné</span></div></div></div>
 
   <div class="step"><div class="t">12h30</div><div class="c"><img class="vig" src="img/vignette-pique-nique.jpg" alt="" width="200" height="200" loading="lazy"><label><input type="checkbox" id="me3"><h3>Pique-nique et aire de jeux</h3></label>
@@ -157,7 +162,7 @@ details li{margin:4px 0}
 
   <div class="step"><div class="t">17h45</div><div class="c"><img class="pic" src="img/mercredi-lanternes.jpg" alt="Animaux en lanternes lumineuses" width="800" height="533" loading="lazy"><label><input type="checkbox" id="me5"><h3>Option : Festival des Lumières</h3></label>
     <details class="more"><summary>Infos</summary><p>Animaux géants lumineux et jeux interactifs dans le parc, tous les soirs de 17h45 à 21h30 jusqu'au 3 janvier. Billet combiné journée + festival : 34 € adulte, 25 € enfant, gratuit avant 3 ans. Le parc ferme à 17h30, le festival enchaîne juste après : à garder seulement si les petits tiennent encore, sinon retour et dodo dans la voiture.</p></details>
-    <div class="links"><a class="btn" href="https://billetterie.parcanimalierlabarben.com/" target="_blank" rel="noopener">Réserver le festival</a></div>
+    <div class="links"><a class="btn alt iti" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parc%20animalier%20de%20La%20Barben%2C%202605%20Route%20du%20Ch%C3%A2teau%2C%2013330%20La%20Barben" target="_blank" rel="noopener">Itinéraire</a><a class="btn" href="https://billetterie.parcanimalierlabarben.com/" target="_blank" rel="noopener">Réserver le festival</a></div>
     <div class="tags"><span class="tag">Facultatif</span><span class="tag w">Billet à part ou combiné</span></div></div></div>
 
   <details><summary>Plan B pluie</summary><ul>
@@ -174,23 +179,26 @@ details li{margin:4px 0}
 
   <div class="step"><div class="t">9h30</div><div class="c"><img class="pic" src="img/jeudi-dinosaure.jpg" alt="Squelette de dinosaure au musée" width="800" height="533" loading="lazy"><label><input type="checkbox" id="je1"><h3>Muséum d'histoire naturelle, Palais Longchamp</h3></label>
     <details class="more"><summary>Infos</summary><p>Squelettes, animaux naturalisés, salle Provence : une heure suffit et tient très bien un petit. <b>Collections permanentes gratuites</b>, ouvert dès 9h.</p></details>
-    <div class="links"><a class="btn alt" href="https://musees.marseille.fr/" target="_blank" rel="noopener">Infos Muséum</a></div>
+    <div class="links"><a class="btn alt iti" href="https://www.google.com/maps/dir/?api=1&amp;destination=Mus%C3%A9um%20d%27histoire%20naturelle%20de%20Marseille%2C%20Palais%20Longchamp%2C%20Marseille" target="_blank" rel="noopener">Itinéraire</a><a class="btn alt" href="https://musees.marseille.fr/" target="_blank" rel="noopener">Infos Muséum</a></div>
     <div class="tags"><span class="tag">Tous âges</span><span class="tag">À l'abri</span></div></div></div>
 
   <div class="step"><div class="t">10h45</div><div class="c"><img class="pic" src="img/jeudi-fontaine-longchamp.jpg" alt="Fontaine et colonnade" width="800" height="533" loading="lazy"><label><input type="checkbox" id="je2"><h3>Fontaines et jeux du parc Longchamp</h3></label>
     <details class="more"><summary>Infos</summary><p>Monter voir la cascade monumentale, puis aire de jeux dans le parc derrière le palais. Pique-nique sur place.</p></details>
+    <div class="links"><a class="btn alt iti" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parc%20Longchamp%2C%20Marseille" target="_blank" rel="noopener">Itinéraire</a></div>
     <div class="tags"><span class="tag">Tous âges</span><span class="tag">Gratuit</span></div></div></div>
 
   <div class="step"><div class="t">13h00</div><div class="c"><img class="vig" src="img/vignette-poussette.jpg" alt="" width="200" height="200" loading="lazy"><label><input type="checkbox" id="je3"><h3>Métro vers le Vieux-Port, marche jusqu'au J4</h3></label>
-    <details class="more"><summary>Infos</summary><p>Un quart d'heure à pied le long du quai, plat, parfait pour une sieste en poussette.</p></details></div></div>
+    <details class="more"><summary>Infos</summary><p>Un quart d'heure à pied le long du quai, plat, parfait pour une sieste en poussette.</p></details>
+    <div class="links"><a class="btn alt iti" href="https://www.google.com/maps/dir/?api=1&amp;destination=Esplanade%20du%20J4%2C%20Marseille" target="_blank" rel="noopener">Itinéraire</a></div></div></div>
 
   <div class="step"><div class="t">14h00</div><div class="c"><img class="pic" src="img/jeudi-grotte.jpg" alt="Peintures préhistoriques dans une grotte" width="800" height="533" loading="lazy"><label><input type="checkbox" id="je4"><h3>Dès 3 ans : la grotte Cosquer</h3></label>
     <details class="more"><summary>Infos</summary><p>On embarque dans des petits modules qui parcourent la réplique de la grotte préhistorique engloutie, avec audioguide. Ouvert tous les jours. Les deux de 9 ans et la grande de 11 ans suivront l'audioguide ; à 3 ans ½ on peut entrer, assis contre un adulte (il fait sombre, le prévenir avant). Environ 19 € adulte, 11 € de 10 à 17 ans, 6 € de 6 à 9 ans, gratuit avant 6 ans.</p></details>
-    <div class="links"><a class="btn" href="https://www.grotte-cosquer.com/billetterie/" target="_blank" rel="noopener">Réserver Cosquer</a></div>
+    <div class="links"><a class="btn alt iti" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cosquer%20M%C3%A9diterran%C3%A9e%2C%20Promenade%20Robert%20Laffont%2C%2013002%20Marseille" target="_blank" rel="noopener">Itinéraire</a><a class="btn" href="https://www.grotte-cosquer.com/billetterie/" target="_blank" rel="noopener">Réserver Cosquer</a></div>
     <div class="tags"><span class="tag">3 ans ½, 9 et 11 ans</span><span class="tag w">Interdit aux moins de 3 ans</span><span class="tag w">Créneau à réserver</span></div></div></div>
 
   <div class="step"><div class="t">14h00</div><div class="c"><img class="pic" src="img/jeudi-luge-j4.jpg" alt="Enfants en luge au bord de la mer" width="800" height="533" loading="lazy"><label><input type="checkbox" id="je5"><h3>Le petit de 2 ans ½ : luge et passerelles du Mucem</h3></label>
     <details class="more"><summary>Infos</summary><p>Pendant ce temps, un seul adulte reste dehors avec lui (et avec le copain de 3 ans ½ s'il préfère ne pas entrer dans la grotte) : piste de luge et patinoire de Noël sur l'esplanade du J4, puis passerelle et remparts du fort Saint-Jean (accès extérieur gratuit, belle vue sur les bateaux).</p></details>
+    <div class="links"><a class="btn alt iti" href="https://www.google.com/maps/dir/?api=1&amp;destination=Fort%20Saint-Jean%2C%20Marseille" target="_blank" rel="noopener">Itinéraire</a></div>
     <div class="tags"><span class="tag">2–4 ans</span><span class="tag">Gratuit</span><span class="tag w">Horaires de la patinoire à vérifier</span></div></div></div>
 
   <div class="step"><div class="t">15h45</div><div class="c"><label><input type="checkbox" id="je6"><h3>Tout le monde se retrouve, goûter face à la mer</h3></label>
@@ -198,6 +206,7 @@ details li{margin:4px 0}
 
   <div class="step"><div class="t">17h00</div><div class="c"><label><input type="checkbox" id="je7"><h3>Retour à Saint-Barnabé : préparatifs du réveillon et dessin animé</h3></label>
     <details class="more"><summary>Infos</summary><p>Les adultes préparent le réveillon pendant que les cinq enfants se posent devant un dessin animé. Choisir un film qui convient aussi aux deux petits (2 ans ½ et 3 ans ½), ou les coucher un moment avant la soirée.</p></details>
+    <div class="links"><a class="btn alt iti" href="https://www.google.com/maps/dir/?api=1&amp;destination=M%C3%A9tro%20Saint-Barnab%C3%A9%2C%20Marseille" target="_blank" rel="noopener">Itinéraire</a></div>
     <div class="tags"><span class="tag">Tous âges</span><span class="tag">À la maison</span></div></div></div>
 
   <details><summary>Variante si personne n'a moins de 3 ans ce jour-là, ou s'il pleut</summary><ul>
@@ -215,10 +224,12 @@ details li{margin:4px 0}
 
   <div class="step"><div class="t">10h00</div><div class="c"><img class="pic" src="img/vendredi-lac-parc.jpg" alt="Lac du parc avec cygnes et rosalie" width="800" height="533" loading="lazy"><label><input type="checkbox" id="ve1"><h3>Parc Borély</h3></label>
     <details class="more"><summary>Infos</summary><p>Grand parc plat : canards et cygnes sur le lac, aires de jeux par tranches d'âge, allées idéales pour trottinettes et draisienne. Si le loueur est ouvert, tour en rosalie à pédales.</p></details>
+    <div class="links"><a class="btn alt iti" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parc%20Bor%C3%A9ly%2C%20Marseille" target="_blank" rel="noopener">Itinéraire</a></div>
     <div class="tags"><span class="tag">Tous âges</span><span class="tag">Gratuit</span></div></div></div>
 
   <div class="step"><div class="t">11h30</div><div class="c"><img class="pic" src="img/vendredi-plage-hiver.jpg" alt="Cerfs-volants sur la plage en hiver" width="800" height="533" loading="lazy"><label><input type="checkbox" id="ve2"><h3>Plages du Prado</h3></label>
     <details class="more"><summary>Infos</summary><p>À cinq minutes à pied du parc : ricochets, coquillages, cerfs-volants s'il y a du vent. Grandes pelouses pour un ballon.</p></details>
+    <div class="links"><a class="btn alt iti" href="https://www.google.com/maps/dir/?api=1&amp;destination=Plages%20du%20Prado%2C%20Marseille" target="_blank" rel="noopener">Itinéraire</a></div>
     <div class="tags"><span class="tag">Tous âges</span><span class="tag">Prévoir un change</span></div></div></div>
 
   <div class="step"><div class="t">12h30</div><div class="c"><img class="vig" src="img/vignette-parapluie.jpg" alt="" width="200" height="200" loading="lazy"><label><input type="checkbox" id="ve3"><h3>Déjeuner au restaurant (ou pique-nique si le vent tombe)</h3></label>
@@ -226,10 +237,12 @@ details li{margin:4px 0}
 
   <div class="step"><div class="t">13h30</div><div class="c"><img class="pic" src="img/vendredi-petit-port.jpg" alt="Petit port au pied des falaises" width="800" height="533" loading="lazy"><label><input type="checkbox" id="ve4"><h3>Option grands : bout du monde à Callelongue</h3></label>
     <details class="more"><summary>Infos</summary><p>Vingt minutes de route de plus jusqu'au petit port où la route s'arrête, à l'entrée des calanques. Courte balade sur les rochers pour les 9–11 ans pendant que les deux petits jouent sur le port, à éviter par fort mistral. Sinon, retour direct par la Corniche pour la vue.</p></details>
+    <div class="links"><a class="btn alt iti" href="https://www.google.com/maps/dir/?api=1&amp;destination=Callelongue%2C%20Marseille" target="_blank" rel="noopener">Itinéraire</a></div>
     <div class="tags"><span class="tag">9–11 ans</span><span class="tag">Facultatif</span></div></div></div>
 
   <div class="step"><div class="t">15h30</div><div class="c"><img class="vig" src="img/vignette-bougies.jpg" alt="" width="200" height="200" loading="lazy"><label><input type="checkbox" id="ve5"><h3>Retour à Saint-Barnabé</h3></label>
-    <details class="more"><summary>Infos</summary><p>Bain des enfants et préparation tranquille avant shabbat.</p></details></div></div>
+    <details class="more"><summary>Infos</summary><p>Bain des enfants et préparation tranquille avant shabbat.</p></details>
+    <div class="links"><a class="btn alt iti" href="https://www.google.com/maps/dir/?api=1&amp;destination=M%C3%A9tro%20Saint-Barnab%C3%A9%2C%20Marseille" target="_blank" rel="noopener">Itinéraire</a></div></div></div>
 
   <details><summary>Plan B pluie</summary><ul>
     <li>Cosquer Méditerranée est ouvert les jours fériés (si pas fait jeudi).</li>
