@@ -52,7 +52,8 @@ nav a.on small{color:var(--bg);opacity:.85}
   <a href="#jeudi" data-d="jeudi">Jeudi<small>31 déc.</small><span class="prog"><i></i></span></a>
   <a href="#vendredi" data-d="vendredi">Vendredi<small>1er janv.</small><span class="prog"><i></i></span></a>
 </nav>
-<button type="button" id="allinfo" class="allinfo" aria-pressed="false">Afficher toutes les infos</button>
+<div class="bar"><button type="button" id="allinfo" class="allinfo" aria-pressed="false">Afficher toutes les infos</button><button type="button" id="share" class="sharebtn">Partager</button></div>
+<input id="shareurl" class="shareurl" readonly hidden aria-label="Lien du planning">
 
 <style>
 section.day{padding-top:18px}
@@ -96,6 +97,11 @@ details.more[open]>summary{background:var(--sea2);border-color:var(--sea2)}
 header details.more{margin-top:4px}header details.more .lead{margin-top:10px}
 .allinfo{display:none;font:inherit;font-size:13.5px;font-weight:700;color:var(--sea);background:none;border:0;padding:4px 0;cursor:pointer;text-decoration:underline}
 .js .allinfo{display:block}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:8px}
+.sharebtn{display:none;font:inherit;font-size:14px;font-weight:700;color:var(--bg);background:var(--sea);border:0;border-radius:99px;padding:7px 16px;cursor:pointer}
+.sharebtn::before{content:"↗  "}
+.js .sharebtn{display:inline-block}
+.shareurl{width:100%;margin-top:8px;font:inherit;font-size:14px;padding:8px 10px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
 details{background:var(--card);border:1.5px dashed var(--line);border-radius:14px;padding:10px 14px;margin:6px 0 0;font-size:14.5px}
 summary{font-weight:700;cursor:pointer}
 details ul{margin:8px 0 2px;padding-left:18px;color:var(--mut)}
@@ -298,6 +304,18 @@ footer{color:var(--mut);font-size:13px;margin-top:18px}
   });
   document.querySelectorAll('nav a').forEach(function(a){
     a.addEventListener('click',function(e){e.preventDefault();location.hash=a.dataset.d;show();window.scrollTo(0,0)});
+  });
+  var sb=document.getElementById('share'),su=document.getElementById('shareurl'),BASE='https://onizard.github.io/travelplanner/marseille/';
+  function said(t){sb.textContent=t;setTimeout(function(){sb.textContent='Partager'},2200)}
+  function showUrl(u){su.value=u;su.hidden=false;su.focus();su.select();said('Lien à copier ci-dessous')}
+  function copy(u){
+    try{navigator.clipboard.writeText(u).then(function(){said('Lien copié')},function(){showUrl(u)})}catch(e){showUrl(u)}
+  }
+  sb.addEventListener('click',function(){
+    var h=location.hash.slice(1),u=BASE+(days.indexOf(h)>0?'#'+h:'');
+    if(navigator.share){
+      try{navigator.share({title:document.title,text:'Notre planning Marseille en famille',url:u}).catch(function(e){if(!e||e.name!=='AbortError')copy(u)})}catch(e){copy(u)}
+    }else copy(u);
   });
   var ai=document.getElementById('allinfo');
   ai.addEventListener('click',function(){
