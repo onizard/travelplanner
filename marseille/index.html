@@ -84,6 +84,13 @@ section.day{padding-top:18px}
 .btn{display:inline-block;text-decoration:none;font-weight:700;font-size:14px;padding:8px 14px;border-radius:10px;background:var(--sea);color:var(--bg)}
 .btn::after{content:" ↗"}
 .btn.iti::before{content:"📍 "}
+.swbtn{font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.btn.swbtn::after{content:""}
+.btn.swbtn::before{content:"⇄ "}
+.c.swapped .pic{display:none}
+.c.swapped .links a:not(.iti){display:none}
+.c.swapped{border-style:dashed;border-color:var(--sun)}
+.tag.v{background:var(--sun2);color:var(--ink)}
 .btn.alt{background:transparent;color:var(--sea);border:1.5px solid var(--sea);padding:6.5px 12px}
 .tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
 .tag{font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:6px;background:var(--sea2);color:var(--sea)}
@@ -367,6 +374,27 @@ footer{color:var(--mut);font-size:13px;margin-top:18px}
     if(navigator.share){
       try{navigator.share({title:document.title,text:'Notre planning Marseille en famille',url:u}).catch(function(e){if(!e||e.name!=='AbortError')copy(u)})}catch(e){copy(u)}
     }else copy(u);
+  });
+  var ALT={"ma2": {"t": "Jardin du Pharo : vue sur le port et aire de jeux", "p": "Grand jardin en surplomb de l'entrée du Vieux-Port : pelouses, aire de jeux et vue sur les bateaux, les forts et le large. Gratuit, environ 20 min à pied en longeant le quai (ou bus). Ça souffle par mistral.", "g": ["Tous âges", "Gratuit"], "d": "Jardin du Pharo, Marseille"}, "ma4": {"t": "Musée d'Histoire de Marseille et port antique", "p": "Au Centre Bourse, à 5 min du Vieux-Port : épaves de bateaux antiques, maquettes, et les vestiges du port grec dans le jardin. Collections permanentes gratuites, à l'abri. Horaires du jour à vérifier.", "g": ["Dès 5-6 ans", "À l'abri", "Gratuit"], "d": "Musée d'Histoire de Marseille, 2 Rue Henri Barbusse, 13001 Marseille"}, "ma5": {"t": "Terrasses du Port : Noël des Merveilles", "p": "Le centre commercial face à la mer installe pour les fêtes un marché de Noël, un carrousel et un labyrinthe de sapins (jusqu'au 3 janvier). À plat et en partie à l'abri, grande terrasse avec vue sur les ferries.", "g": ["Tous âges", "Poussette OK"], "d": "Les Terrasses du Port, 9 Quai du Lazaret, 13002 Marseille"}, "me5": {"t": "Retour direct et soirée jeux à la maison", "p": "On quitte le zoo à la fermeture (17h30), les petits dorment dans la voiture, et les grands sortent un jeu de société à l'arrivée.", "g": ["Tous âges", "Repos"], "d": "Métro Saint-Barnabé, Marseille"}, "je1": {"t": "Musée des Beaux-Arts, Palais Longchamp", "p": "Dans l'autre aile du palais : grands tableaux et sculptures, à parcourir en mode chasse aux détails (un chien, un bateau, un bébé…). Collections permanentes gratuites. Horaires du 31 à vérifier : fermeture avancée à 16h.", "g": ["Dès 5-6 ans", "À l'abri", "Gratuit"], "d": "Musée des Beaux-Arts de Marseille, Palais Longchamp, Marseille"}, "je4": {"t": "Mucem : expositions et visites flash en famille", "p": "Juste à côté de Cosquer. Ouvert de 10h à 19h, avec des visites flash en famille pendant les vacances ; passerelle spectaculaire vers le fort Saint-Jean. Accessible aussi au petit de 2 ans ½.", "g": ["Tous âges", "À l'abri"], "d": "Mucem, 1 Esplanade J4, 13002 Marseille"}, "je5": {"t": "Terrasses du Port : carrousel et labyrinthe de sapins", "p": "À dix minutes à pied du J4, à l'abri du vent : carrousel, labyrinthe de sapins et marché de Noël (jusqu'au 3 janvier).", "g": ["2–4 ans", "À l'abri du vent"], "d": "Les Terrasses du Port, 9 Quai du Lazaret, 13002 Marseille"}, "ve1": {"t": "Parc Pastré (campagne Pastré)", "p": "Grand parc au pied des collines, un peu plus au sud : canal, bassins avec canards, aires de jeux et larges allées pour courir. Gratuit, plus abrité du vent que le bord de mer.", "g": ["Tous âges", "Gratuit"], "d": "Campagne Pastré, 155 Avenue de Montredon, 13008 Marseille"}, "ve2": {"t": "Bowl du Prado et promenade de l'Escale Borély", "p": "Regarder les skateurs et les trottinettes dans le grand bowl, puis promenade à plat le long de l'Escale Borély. Les grandes peuvent apporter leur trottinette.", "g": ["Tous âges", "Gratuit"], "d": "Skatepark du Prado, Marseille"}, "ve4": {"t": "Vallon des Auffes, par la Corniche", "p": "Sur la route du retour : minuscule port de pêche niché sous un pont de pierre, barques colorées et cabanons. Dix minutes de balade suffisent ; stationnement difficile, se garer sur la Corniche.", "g": ["Tous âges", "Facultatif"], "d": "Vallon des Auffes, Marseille"}},SKEY='marseille-switch-v1',sw={};
+  try{sw=JSON.parse(localStorage.getItem(SKEY)||'{}')||{}}catch(e){sw={}}
+  Object.keys(ALT).forEach(function(id){
+    var cb=document.getElementById(id); if(!cb)return;
+    var c=cb.closest('.c'),h3=c.querySelector('h3'),p=c.querySelector('details.more p'),tg=c.querySelector('.tags'),it=c.querySelector('a.iti'),lk=c.querySelector('.links'),a=ALT[id];
+    var o={t:h3.textContent,p:p.innerHTML,g:tg?tg.innerHTML:'',d:it?it.href:''};
+    var b=document.createElement('button'); b.type='button'; b.className='btn alt swbtn'; b.textContent='Switcher';
+    lk.appendChild(b);
+    function apply(on){
+      c.classList.toggle('swapped',on);
+      h3.textContent=on?a.t:o.t; p.innerHTML=on?a.p:o.p;
+      if(tg)tg.innerHTML=on?'<span class="tag v">Variante</span>'+a.g.map(function(x){return '<span class="tag">'+x+'</span>'}).join(''):o.g;
+      if(it)it.href=on?'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(a.d):o.d;
+      b.textContent=on?'Revenir au plan':'Switcher'; b.setAttribute('aria-pressed',on?'true':'false');
+    }
+    if(sw[id])apply(true);
+    b.addEventListener('click',function(){
+      sw[id]=!sw[id]; apply(!!sw[id]);
+      try{localStorage.setItem(SKEY,JSON.stringify(sw))}catch(e){}
+    });
   });
   var ai=document.getElementById('allinfo');
   ai.addEventListener('click',function(){
